@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #5C0A1E;
+  --color-maroon-deep: #3B0613;
+  --color-maroon-dark: #25030B;
+  --color-gold: #C9A24B;
+  --color-gold-light: #E8CF8F;
+  --color-gold-dark: #9B7729;
+  --color-ivory: #FBF5E6;
+  --color-ivory-warm: #F5E9CE;
+  --color-emerald-royal: #0F4C3A;
+
+  --font-display: "Cinzel", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-body: "Cormorant Garamond", Georgia, serif;
+  --font-shloka: "Noto Serif Gurmukhi", serif;
+}
+
+:root {
+  color-scheme: dark;
+  --maroon: #5C0A1E;
+  --maroon-deep: #3B0613;
+  --gold: #C9A24B;
+  --gold-light: #E8CF8F;
+  --ivory: #FBF5E6;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--maroon-deep);
+  color: var(--ivory);
+  font-family: var(--font-body);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Gold-foil gradient text utility */
+.gold-foil-text {
+  background: linear-gradient(
+    135deg,
+    #b6892f 0%,
+    #f3df9e 28%,
+    #c9a24b 52%,
+    #f9ebbf 76%,
+    #9b7729 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Gold shimmer border gradient */
+.gold-border-gradient {
+  border-image: linear-gradient(
+    135deg,
+    rgba(201, 162, 75, 0.35),
+    rgba(232, 207, 143, 0.9),
+    rgba(201, 162, 75, 0.35)
+  ) 1;
+}
+
+/* Subtle royal damask/paper texture overlay */
+.royal-paper-texture {
+  background-image: radial-gradient(
+      rgba(232, 207, 143, 0.06) 1px,
+      transparent 0
+    ),
+    radial-gradient(rgba(201, 162, 75, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #25030b;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 162, 75, 0.45);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
